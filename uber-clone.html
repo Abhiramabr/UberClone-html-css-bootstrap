@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ride with Uber | Request ride 24x7 | Uber Clone</title>
+    <!-- fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- css -->
+    <link rel="stylesheet" href="./style.css" class="css" />
+    <!-- bootstrap cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- favicon -->
+     <link rel="shortcut icon" href="https://tb-static.uber.com/prod/udam-assets/e24f1914-1e23-4896-ad77-22e88c37c2f9.svg" type="image/x-icon">
+  </head>
+  <body>
+    <header>
+        <nav
+        class="navbar navbar-expand-lg bg-dark border-bottom border-body fixed-top"
+        data-bs-theme="dark"
+      >
+        <div class="container-fluid ms-5">
+          <a class="navbar-brand" href="#">Uber</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarText"
+            aria-controls="navbarText"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            aria-controls="navbarNavDropdown"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarText">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#">Ride</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Drive</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Business</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  About
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">About us</a></li>
+                  <li><a class="dropdown-item" href="#">Our offerings</a></li>
+                  <li><a class="dropdown-item" href="#">How Uber works</a></li>
+                </ul>
+              </li>
+            </ul>
+
+            <!-- <span class="navbar-text">
+        Navbar text with an inline element
+      </span> -->
+            <span>
+              <div class="collapse navbar-collapse me-5" id="navbarText2">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href=""
+                      ><i class="fa-solid fa-earth-americas"></i> EN</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Help</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Login</a>
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="btn btn-light rounded-pill"
+                      href="https://auth.uber.com/v2/?breeze_init_req_id=8ed6920c-8d4d-4b0e-b66a-a6566c4e81cb&breeze_local_zone=phx52&next_url=https%3A%2F%2Fm.uber.com%2Fgo%2Flogin-redirect%2F%3FpreviousPathname%3D%252Fgo%252Fsign-up&sm_flow_id=uJLqBFPl&state=4Sn7lEGzAxXfELLiQ3COpeqB6ZJHw-ZTDUxrObJAe2k%3D"
+                      role="button"
+                      >Sign Up</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </span>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section id="section1">
+      <div id="sectiondiv1">
+        <div id="content1">
+          <h1 style="font-size: 55px; font-weight: 640">
+            Request a ride for <br />now or later
+          </h1>
+          <p>
+            <i style="color: green" class="fa-solid fa-tag"></i> Up to 50% off
+            your first 5 Uber rides.
+            <span style="font-size: 14px; color: gray; opacity: 0.8"
+              >T&Cs apply.* <br />
+              *Valid within 15 days of signup.</span
+            >
+          </p>
+          <form>
+            <div class="mb-3">
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Enter Location"
+                id="exampleInputEmail1"
+                aria-describedby="emailHelp"
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="password"
+                class="form-control"
+                id="exampleInputPassword1"
+                placeholder="Enter Destination"
+              />
+            </div>
+
+            <button type="submit" class="btn btn-dark">See Prices</button>
+            <button type="submit" class="btn btn-secondary">
+              Schedule for later
+            </button>
+          </form>
+        </div>
+        <div id="img1">
+          <img
+            src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1152/height=1152/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy80MmEyOTE0Ny1lMDQzLTQyZjktODU0NC1lY2ZmZmUwNTMyZTkucG5n"
+            alt="uber"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="section2">
+      <h1 class="headingsh1">Suggestions</h1>
+      <div id="maincard" class="d-flex justify-content-around">
+        <div class="cards" class="card mb-3" style="max-width: 350px">
+          <div class="row g-0">
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title pt-3 ps-3">Ride</h5>
+                <p class="card-text pt-3 ps-3">
+                  <small
+                    >Go anywhere with Uber. Request a ride, hop in, and
+                    go.</small
+                  >
+                </p>
+                <button type="button" class="btn btn-light rounded-pill ms-3">
+                  Details
+                </button>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <img
+                src="https://mobile-content.uber.com/launch-experience/top_bar_rides_3d.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+        <div class="cards" class="card mb-3" style="max-width: 350px">
+          <div class="row g-0">
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title pt-3 ps-3">Reserve</h5>
+                <p class="card-text pt-3 ps-3">
+                  <small
+                    >Reserve your ride in advance so you can relax on the day of
+                    your trip.</small
+                  >
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-light rounded-pill ms-3 mb-3"
+                >
+                  Details
+                </button>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <img
+                src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+        <div class="cards" class="card mb-3" style="max-width: 350px">
+          <div class="row g-0">
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title pt-3 ps-3">Intercity</h5>
+                <p class="card-text pt-3 ps-3">
+                  <small
+                    >Get convenient, affordable outstation cabs anytime
+                    at your door.</small
+                  >
+                </p>
+                <button type="button" class="btn btn-light rounded-pill ms-3">
+                  Details
+                </button>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <img
+                src="https://mobile-content.uber.com/launch-experience/intercity.png"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        id="lastcard"
+        class="cards"
+        class="card mb-3"
+        style="max-width: 350px"
+      >
+        <div class="row g-0">
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title pt-3 ps-3">Rentals</h5>
+              <p class="card-text pt-3 ps-3">
+                <small
+                  >Request a trip for a block of time and make multiple
+                  stops.</small
+                >
+              </p>
+              <button
+                type="button"
+                class="btn btn-light rounded-pill ms-3 mb-3"
+              >
+                Details
+              </button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://mobile-content.uber.com/launch-experience/Hourly2021.png"
+              class="img-fluid rounded-start"
+              alt="..."
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h1 class="headingsh1">Plan for later</h1>
+      <div id="reserve-div">
+        <div class="reserve-card">
+          <div class="reserve-text">
+            <h1>Get your ride right<br>with Uber Reserve</h1>
+            <p class="fw-semibold mt-4">Choose date and time</p>
+
+            <div class="d-flex gap-3">
+              <div>
+                <label for="date">Date</label>
+                <input type="date" id="date" class="form-control" />
+              </div>
+              <div>
+                <label for="time">Time</label>
+                <input type="time" id="time" class="form-control" />
+              </div>
+            </div>
+
+            <button class="mt-3 btn btn-dark col-11">Next</button>
+          </div>
+
+          <div class="reserve-img">
+            <img src="./assets/uber_watch.png" alt="Uber Reserve Image" />
+          </div>
+        </div>
+        <div id="benefits-container">
+          <h3>Benefits</h3>
+          <ul>
+            <li>
+              <i class="fa-solid fa-calendar"></i> Choose your exact pickup time
+              up to 90 days in advance.
+            </li>
+            <li>
+              <i class="fa-solid fa-clock"></i> Extra wait time included to meet
+              your ride.
+            </li>
+            <li>
+              <i class="fa-solid fa-grip-lines"></i> Cancel at no charge up to
+              60 minutes in advance.
+            </li>
+          </ul>
+          <a href="" style="color: black; font-weight: lighter">See terms</a>
+        </div>
+      </div>
+    </section>
+    <!-- <div id="sticky-container">
+      <a href="">See prices</a>
+    </div> -->
+
+    <section id="section4">
+      <div id="friends-container">
+        <div id="friends-img">
+          <img
+            src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1152/height=648/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mNzdhYTM4MC1hMzc4LTQ3YmYtOGI4OC1hYWJhMTU4N2VmZGQucG5n"
+            alt=""
+          />
+        </div>
+        <div id="friends-content">
+          <h1>Ride with friends seamlessly</h1>
+          <p>
+            Riding with friends just got easier: set up a group ride in the Uber
+            app, invite your friends, and arrive at your destination. Friends
+            who ride together save together.
+          </p>
+          <a href="" style="color: black; font-weight: lighter">Learn More</a>
+        </div>
+      </div>
+    </section>
+    <section id="section5">
+      <h1 class="headingsh1">Use the Uber app to help you travel your way</h1>
+      <div id="travel-main">
+        <div class="card" style="width: 21rem">
+          <img
+            src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=768/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy81NGY2MDE2MS1jZjZiLTQ0MDEtYTMwOS04YmIxOTZjMDAxNGMuanBn"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">Ride options</h5>
+            <p class="card-text">
+              There’s more than one way to move with Uber, no matter where you
+              are or where you’re headed next.
+            </p>
+            <a href="#" class="btn btn-dark">Search ride options</a>
+          </div>
+        </div>
+        <div class="card" style="width: 21rem">
+          <img
+            src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=768/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9mOWJhMjdjNC02NjVjLTRjY2EtODE2MS05ZTNmODdmNDk5OTQucG5n"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">700+ airports</h5>
+            <p class="card-text">
+              You can request a ride to and from most major airports. Schedule a
+              ride to the airport for one less thing to worry about.
+            </p>
+            <a href="#" class="btn btn-dark">Search airports</a>
+          </div>
+        </div>
+        <div class="card" style="width: 21rem">
+          <img
+            src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=768/height=768/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9iOGMzOWRlMC02ZTEzLTQ4NWItYmE0NS02NjUxMTE3MGM2MmEuanBn"
+            class="card-img-top"
+            alt="..."
+          />
+          <div class="card-body">
+            <h5 class="card-title">15,000+ cities</h5>
+            <p class="card-text">
+              The app is available in thousands of cities worldwide, so you can
+              request a ride even when you’re far from home.
+            </p>
+            <a href="#" class="btn btn-dark">Search cities</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="section6">
+      <div id="business-main">
+        <div id="business-content">
+          <h1>Looking for business solutions?</h1>
+          <br />
+          <p>Get information about how companies leverage Uber for Business:</p>
+          <ul>
+            <li><a style="color: white" href="">Business travel</a></li>
+            <li><a style="color: white" href="">Courtesy rides</a></li>
+            <li><a style="color: white" href="">Meal programs</a></li>
+            <li><a style="color: white" href="">Item delivery</a></li>
+          </ul>
+          <button type="button" class="btn btn-light btn-lg">
+            Get started
+          </button>
+          <a style="color: white" class="ps-3" href=""
+            >Check out our solutions</a
+          >
+        </div>
+        <div id="business-image">
+          <img
+            src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1152/height=648/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9kNjQ4ZjViNi1iYjVmLTQ1MGUtODczMy05MGFlZmVjYmQwOWUuanBn"
+            alt="image"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="section7">
+      <h1 class="headingsh1">Frequently asked questions</h1>
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              Can I have a lost item delivered to me?
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              The Uber app helps provide a delivery solution that can save you a
+              trip across town, whether it’s for a last-minute birthday gift or
+              your forgotten keys. Just choose Package in the Uber app.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              Can I rent a car using Uber?
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Yes. Find out more about how car rentals work.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+              Can I request a ride that picks up friends in different locations?
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              Yes. Set up a group ride in the Uber app, invite your friends, and
+              arrive at your destination together.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="section8">
+      <h1>Do more in the app</h1>
+      <div id="app-container">
+        <div class="card mb-3" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2304/height=2304/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9hNTk5ODZhZC0wZDlmLTQzOTYtODUzOS0zODliY2U5N2Y1NzkucG5n"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div style="padding: 40px">
+                <div class="card-body">
+                  <h5 class="card-title">Download the Uber app</h5>
+                  <p class="card-text">
+                    Scan to Download
+                    <i
+                      style="padding-left: 100px"
+                      class="fa-solid fa-arrow-right"
+                    ></i>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3" style="max-width: 540px">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="./assets/e24f1914-1e23-4896-ad77-22e88c37c2f9.jpg"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div style="padding: 50px">
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Sign up to ride
+                    <i
+                      style="padding-left: 80px"
+                      class="fa-solid fa-arrow-right"
+                    ></i>
+                  </h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="section9">
+      <p>
+        *Join the millions of riders who trust Uber for their everyday travel
+        needs. Get doorstep pickup and dropoff to your chosen destination at the
+        tap of a button. Select from a wide range of affordable options, such as
+        Uber Auto, Uber Moto, and Cabs.
+      </p>
+      <p>
+        Limited-period offer- Discount on first 5 trips (cab or moto) completed
+        within 15 days of signing up. The offer is valid only for first-time
+        users only. The promotion shall apply automatically to eligible rides.
+        Download the Uber app now to request your first ride.
+      </p>
+      <p>
+        Discounts applicable - (i) For cab rides- 25% discount (maximum discount
+        of INR 75 per ride) (ii) For moto rides- 50% discount (maximum discount
+        of INR 50 per ride)
+      </p>
+      <p>This offer cannot be combined with any other offers or promo codes.</p>
+      <p>The offer is non-transferrable and limited to one per user/account.</p>
+      <p>
+        Uber reserves the right to alter, suspend or withdraw the promotion
+        offer in the future in its sole discretion without any prior notice.
+        Terms and conditions apply.
+      </p>
+      <br /><br /><br />
+      <p>
+        Certain requirements and features vary by country, region, and city.
+      </p>
+    </section>
+    <footer>
+      <h3 style="font-weight: 400; padding-left: 40px">Uber</h3>
+      <br />
+      <h5 style="font-weight: 400; padding-left: 40px">Visit Help Center</h5>
+      <br />
+      <div id="footer-container">
+        <ul>
+          <li>
+            <a style="font-size: 20px; font-weight: 500" href="">Company</a>
+          </li>
+          <li><a href="">About us</a></li>
+          <li><a href="">Our offerings</a></li>
+          <li><a href="">Newsroom</a></li>
+          <li><a href="">Investors</a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Careers</a></li>
+        </ul>
+        <ul>
+          <li>
+            <a style="font-size: 20px; font-weight: 500" href="">Products</a>
+          </li>
+          <li><a href="">Ride</a></li>
+          <li><a href="">Drive</a></li>
+          <li><a href="">Eat</a></li>
+          <li><a href="">Uber for Business</a></li>
+          <li><a href="">Uber Freight</a></li>
+          <li><a href="">Gift cards</a></li>
+          <li><a href="">Uber Health</a></li>
+        </ul>
+        <ul>
+          <li>
+            <a style="font-size: 20px; font-weight: 500" href=""
+              >Global citizenship</a
+            >
+          </li>
+          <li><a href="">Safety</a></li>
+          <li><a href="">Sustainability</a></li>
+        </ul>
+        <ul>
+          <li>
+            <a style="font-size: 20px; font-weight: 500" href="">Travel</a>
+          </li>
+          <li><a href="">Reserve</a></li>
+          <li><a href="">Airports</a></li>
+          <li><a href="">Cities</a></li>
+        </ul>
+      </div>
+      <div id="socials-container">
+        <div style="display:flex; gap: 30px;">
+          <button type="button" class="btn btn-outline-dark"><i style="color:white;" class="fa-brands fa-linkedin"></i></button>
+          <button type="button" class="btn btn-outline-dark"><i style="color:white;"  class="fa-brands fa-youtube"></i></i></button>
+          <button type="button" class="btn btn-outline-dark"><i style="color:white;"  class="fa-brands fa-instagram"></i></i></button>
+          <button type="button" class="btn btn-outline-dark"><i style="color:white;"  class="fa-brands fa-x-twitter"></i></i></button>
+        </div>
+        <div>
+          <p style="display: inline; padding-right: 15px;"><i class="fa-solid fa-globe"></i> English</p>
+          <p style="display: inline;"><i class="fa-solid fa-location-dot"></i> Thiruvananthapuram</p>
+        </div>
+      </div>
+      <div id="downloads-container">
+        <div>
+          <a href=""><img src="https://tb-static.uber.com/prod/udam-assets/07335cd8-47d5-51a0-a07b-125195eb4cea.svg"> </a>
+        </div>
+        <div>
+          <a href=""><img src="https://tb-static.uber.com/prod/udam-assets/e723f2d5-90c4-5d3b-ad4d-c36fa5597879.svg"></a>
+        </div>
+      </div>
+      <div id="copyright-container">
+        <div>
+        <small>&copy2025 Uber Clone Inc.</small>
+      </div>
+      <div style="display:flex;gap:20px;">
+        <small>Privacy</small>
+        <small>Accessibility</small>
+        <small>Terms</small>
+      </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
